@@ -1,0 +1,270 @@
+[bridge] serving snapshots on ('127.0.0.1', 9996)
+[bridge] source file: data/snapshots.csv
+[bridge] client connected: ('127.0.0.1', 53077)
+[bridge] client disconnected: ('127.0.0.1', 53077)
+[bridge] client connected: ('127.0.0.1', 53109)
+[bridge] client disconnected: ('127.0.0.1', 53109)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=8>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53126)
+[bridge] client connected: ('127.0.0.1', 53127)
+[bridge] client connected: ('127.0.0.1', 53156)
+[bridge] client disconnected: ('127.0.0.1', 53156)
+[bridge] client disconnected: ('127.0.0.1', 53126)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=8>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client disconnected: ('127.0.0.1', 53127)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=9>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53160)
+[bridge] client connected: ('127.0.0.1', 53161)
+[bridge] client connected: ('127.0.0.1', 53171)
+[bridge] client disconnected: ('127.0.0.1', 53171)
+[bridge] client connected: ('127.0.0.1', 53172)
+[bridge] client connected: ('127.0.0.1', 53173)
+[bridge] client disconnected: ('127.0.0.1', 53172)
+[bridge] client connected: ('127.0.0.1', 53174)
+[bridge] client disconnected: ('127.0.0.1', 53173)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client disconnected: ('127.0.0.1', 53174)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=10>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53175)
+[bridge] client disconnected: ('127.0.0.1', 53175)
+[bridge] client connected: ('127.0.0.1', 53176)
+[bridge] client connected: ('127.0.0.1', 53177)
+[bridge] client disconnected: ('127.0.0.1', 53176)
+[bridge] client connected: ('127.0.0.1', 53178)
+[bridge] client disconnected: ('127.0.0.1', 53177)
+[bridge] client connected: ('127.0.0.1', 53181)
+[bridge] client disconnected: ('127.0.0.1', 53178)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=10>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client disconnected: ('127.0.0.1', 53181)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53183)
+[bridge] client connected: ('127.0.0.1', 53184)
+[bridge] client disconnected: ('127.0.0.1', 53183)
+[bridge] client disconnected: ('127.0.0.1', 53184)
+[bridge] client connected: ('127.0.0.1', 53185)
+[bridge] client connected: ('127.0.0.1', 53186)
+[bridge] client disconnected: ('127.0.0.1', 53185)
+[bridge] client disconnected: ('127.0.0.1', 53186)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=12>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53188)
+[bridge] client connected: ('127.0.0.1', 53189)
+[bridge] client disconnected: ('127.0.0.1', 53188)
+[bridge] client disconnected: ('127.0.0.1', 53189)
+[bridge] client connected: ('127.0.0.1', 53190)
+[bridge] client connected: ('127.0.0.1', 53191)
+[bridge] client disconnected: ('127.0.0.1', 53190)
+[bridge] client disconnected: ('127.0.0.1', 53191)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53198)
+[bridge] client connected: ('127.0.0.1', 53199)
+[bridge] client disconnected: ('127.0.0.1', 53198)
+[bridge] client disconnected: ('127.0.0.1', 53199)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53200)
+[bridge] client connected: ('127.0.0.1', 53201)
+[bridge] client disconnected: ('127.0.0.1', 53200)
+[bridge] client connected: ('127.0.0.1', 53202)
+[bridge] client disconnected: ('127.0.0.1', 53201)
+[bridge] client disconnected: ('127.0.0.1', 53202)
+[bridge] client connected: ('127.0.0.1', 53203)
+[bridge] client connected: ('127.0.0.1', 53204)
+[bridge] client disconnected: ('127.0.0.1', 53203)
+[bridge] client connected: ('127.0.0.1', 53205)
+[bridge] client disconnected: ('127.0.0.1', 53204)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client disconnected: ('127.0.0.1', 53205)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=10>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53206)
+[bridge] client connected: ('127.0.0.1', 53207)
+[bridge] client disconnected: ('127.0.0.1', 53206)
+[bridge] client disconnected: ('127.0.0.1', 53207)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53208)
+[bridge] client disconnected: ('127.0.0.1', 53208)
+[bridge] client connected: ('127.0.0.1', 53209)
+[bridge] client connected: ('127.0.0.1', 53210)
+[bridge] client disconnected: ('127.0.0.1', 53209)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=10>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client disconnected: ('127.0.0.1', 53210)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 53211)
+[bridge] client connected: ('127.0.0.1', 53212)
+[bridge] client disconnected: ('127.0.0.1', 53211)
+[bridge] client disconnected: ('127.0.0.1', 53212)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=11>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 58630)
+[bridge] client disconnected: ('127.0.0.1', 58630)
+[bridge] client disconnected: ('127.0.0.1', 53160)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=8>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 51, in tail_and_broadcast
+    await w.drain()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 386, in drain
+    await self._protocol._drain_helper()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 172, in _drain_helper
+    await waiter
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1094, in _write_sendmsg
+    nbytes = self._sock.sendmsg(self._get_sendmsg_buffer())
+BrokenPipeError: [Errno 32] Broken pipe
+[bridge] client disconnected: ('127.0.0.1', 53161)
+Unhandled exception in client_connected_cb
+transport: <_SelectorSocketTransport closed fd=9>
+Traceback (most recent call last):
+  File "/Users/priyankasingaravel/Documents/C++ Practice/Project/snapshots_bridge.py", line 17, in handle
+    await writer.wait_closed()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/streams.py", line 358, in wait_closed
+    await self._protocol._get_close_waiter(self)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/selector_events.py", line 1005, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+ConnectionResetError: [Errno 54] Connection reset by peer
+[bridge] client connected: ('127.0.0.1', 58675)
+[bridge] client connected: ('127.0.0.1', 58676)
+[bridge] client connected: ('127.0.0.1', 60849)
+[bridge] client disconnected: ('127.0.0.1', 60849)
+[bridge] client disconnected: ('127.0.0.1', 58676)
+[bridge] client disconnected: ('127.0.0.1', 58675)

@@ -1,0 +1,36 @@
+services:
+  # Snapshot Server Service
+  - type: web
+    name: live-orderbook-snapshots
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash run_servers.sh
+    envVars:
+      - key: PROCESS_TYPE
+        value: snapshot
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 9996
+      - key: PYTHON_VERSION
+        value: 3.10.0
+    autoDeploy: true
+
+  # Dashboard Service
+  - type: web
+    name: live-orderbook-dashboard
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash run_servers.sh
+    envVars:
+      - key: PROCESS_TYPE
+        value: dashboard
+      - key: HOST
+        value: 0.0.0.0
+      - key: SNAPSHOT_HOST
+        value: live-orderbook-snapshots
+      - key: SNAPSHOT_PORT
+        value: 9996
+      - key: PYTHON_VERSION
+        value: 3.10.0
+    autoDeploy: true
